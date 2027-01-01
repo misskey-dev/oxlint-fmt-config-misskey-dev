@@ -27,16 +27,19 @@ export const stylisticRules: DummyRuleMap = {
 		'ObjectExpression': 'first',
 	}],
 	'@stylistic/lines-between-class-members': 'off',
-	'@stylistic/list-style': ['error', {
-		'singleLine': {
-			'spacing': 'never',
-		},
-		'overrides': {
-			'{}': { 'singleLine': { 'spacing': 'always' } },
-			'()': 'off',
-			'<>': 'off',
-		},
-	}],
+	// https://github.com/eslint-stylistic/eslint-stylistic/issues/1354
+	// '@stylistic/list-style': ['error', {
+	// 	'singleLine': {
+	// 		'spacing': 'never',
+	// 	},
+	// 	'overrides': {
+	// 		'{}': { 'singleLine': { 'spacing': 'always' } },
+	// 		'()': 'off',
+	// 		'<>': 'off',
+	// 	},
+	// }],
+	'@stylistic/array-bracket-spacing': ['error', 'never'],
+	'@stylistic/object-curly-spacing': ['error', 'always'],
 	'@stylistic/no-multi-spaces': ['error'],
 	'@stylistic/no-multiple-empty-lines': ['error', { 'max': 1 }],
 	'@stylistic/padded-blocks': ['error', 'never'],
